@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+node_modules/
+
+# dev.sh 运行产物（日志与 pid）
+run/
